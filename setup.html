@@ -220,11 +220,7 @@
 </header>
 
 <!-- COMING SOON announcement bar -->
-<a class="announce" href="https://medical-search-public.vercel.app/" target="_blank" rel="noopener">
-  <span class="announce-badge">公開中</span>
-  <span class="announce-text"><strong>アプリは無料</strong>。自分のNotionをつないで、検索もクイズもそのまま使えます。</span>
-  <span class="announce-link">アプリを開く →</span>
-</a>
+<a class="announce" href="premium.html#notice"><span class="announce-badge">重要なお知らせ</span><span class="announce-text">MediNodeプレミアムは新規申し込みの受付を終了しました。</span><span class="announce-link">詳しく見る →</span></a>
 
 <section class="page-hero">
   <div class="wrap">
@@ -240,11 +236,11 @@
   <div class="wrap-narrow">
     <div class="free-db-banner reveal" style="background:linear-gradient(135deg,var(--brand-50),#fff);border-color:var(--brand-100)">
       <div class="fdb-left">
-        <span class="fdb-badge">✨ いちばん早い始め方</span>
-        <h3>設定の前に、まず「体験だけ」もできます。</h3>
-        <p><strong>メールアドレスひとつ</strong>で、専門医の救急・集中治療ナレッジを<strong>3日間そのまま</strong>検索・クイズできます（Notion設定・コード・カード不要）。使い心地を確かめてから、このページの手順で自分のNotionをつなぐのがおすすめです。</p>
+        <span class="fdb-badge">プレミアムのお知らせ</span>
+        <h3>プレミアムの新規受付を終了しました</h3>
+        <p>現在のWebアプリは引き続きお使いいただけます。個人のNotionや部署の共有DBをつなぐ手順は、下記をご覧ください。</p>
       </div>
-      <a class="btn btn-primary btn-arrow fdb-btn" href="https://medical-search-public.vercel.app/" target="_blank" rel="noopener">体験をはじめる（無料）</a>
+      <a class="btn btn-primary btn-arrow fdb-btn" href="premium.html#notice">お知らせを見る</a>
     </div>
   </div>
 </section>
@@ -331,7 +327,7 @@
         <div style="font-weight:800;font-size:1.08rem;margin-bottom:4px">何から始めますか？</div>
         <p style="color:var(--slate-light);font-size:.86rem;margin-bottom:16px">使いたいものを選んでください（複数選択可）。あとから「設定」で追加もできます。</p>
         <div class="choice-replica">
-          <div class="choice"><div class="chk"></div><div class="ctxt"><h5>⭐ 専門医の知識を使う <span class="lbl">おすすめ・設定不要</span></h5><p>作者（専門医）が配信する医療ナレッジを検索します。アカウント登録だけで3日間無料でお試しできます。</p></div></div>
+          <div class="choice"><div class="chk"></div><div class="ctxt"><h5>⭐ 専門医の知識を使う <span class="lbl">新規受付終了</span></h5><p>新規申し込みの受付は終了しました。</p></div></div>
           <div class="choice on"><div class="chk">✓</div><div class="ctxt"><h5>🧑 自分の知識を使う <span class="lbl">個人のNotion</span></h5><p>自分のNotionに作った医療メモを検索します。Notionの画面でページを選んで許可するだけでつながります。</p></div></div>
           <div class="choice"><div class="chk"></div><div class="ctxt"><h5>🏥 みんなの知識を使う <span class="lbl">部署の共有DB</span></h5><p>職場で共有しているDBを検索します。代表者からもらったTokenとURLでOK（自分のNotionは不要）。</p></div></div>
         </div>
@@ -342,7 +338,7 @@
             <div class="wiz-head"><img src="assets/icon-192.png" alt=""><div class="t">MediNode</div><div class="s">初回セットアップ</div></div>
             <div class="wiz-card">
               <div><div class="wt">何から始めますか？</div><div class="ws">使いたいものを選んでください（複数選択可）</div></div>
-              <div class="wopt"><span class="wchk">✓</span><div><h6>⭐ 専門医の知識を使う <span class="wl">おすすめ・設定不要</span></h6><p>登録だけで3日間無料でお試しできます</p></div></div>
+              <div class="wopt"><span class="wchk">✓</span><div><h6>⭐ 専門医の知識を使う <span class="wl">新規受付終了</span></h6><p>新規申し込みの受付は終了しました。</p></div></div>
               <div class="wopt on"><span class="wchk">✓</span><div><h6>🧑 自分の知識を使う <span class="wl">個人のNotion</span></h6><p>自分のNotionに作った医療メモを検索します</p></div></div>
               <div class="wopt"><span class="wchk">✓</span><div><h6>🏥 みんなの知識を使う <span class="wl">部署の共有DB</span></h6><p>職場で共有しているDBを検索します</p></div></div>
               <div class="wiz-next">次へ →</div>
@@ -595,54 +591,7 @@
     </div>
 
     <!-- ROUTE: PREMIUM -->
-    <div class="route-panel" id="route-premium">
-      <div class="route-intro">
-        <h3>⭐ 専門医の知識を使うルート</h3>
-        <p>作者（専門医）がメンテナンスする医療ナレッジ・参考文献を検索します。<strong>自分のNotionもAlgoliaも不要</strong>。登録すればすぐ使えます。シンプルモードのままでも利用できます。</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal">
-          <div class="badge done">1</div>
-          <div class="step-card">
-            <h3>「専門医の知識を使う」を選ぶ <span class="tag req">必須</span></h3>
-            <p>最初の画面で「⭐ 専門医の知識を使う」にチェック。Notion/Algoliaの設定はスキップされます。</p>
-          </div>
-        </div>
-        <div class="step reveal">
-          <div class="badge">2</div>
-          <div class="step-card">
-            <h3>まずは無料で試す <span class="tag req">必須</span></h3>
-            <p>各タブの<strong>「⭐プレミアム」フィルタ</strong>、または設定パネルの登録ボタンから進みます。始め方は3通りです。</p>
-            <div class="db-way">
-              <div class="way recommend">
-                <div class="way-head">✨ ① アカウント登録だけで始める <span class="way-pill rec">コード・カード不要・3日間</span></div>
-                <p>セットアップの最後に<strong>メールアドレスを登録するだけ</strong>で、<strong>3日間の無料お試し</strong>が自動で始まります。コードもカードもいりません。期間が終わると自動で通常表示に戻ります。</p>
-              </div>
-              <div class="way">
-                <div class="way-head">🎁 ② noteの無料コードを入力 <span class="way-pill">カード不要・3週間</span></div>
-                <p>note記事に載っている<strong>無料コードをアプリの登録画面に入力</strong>すると、カード登録なしで<strong>21日間</strong>試せます。期間が終わると自動で通常表示に戻り、<strong>勝手に課金されることはありません</strong>。</p>
-              </div>
-              <div class="way">
-                <div class="way-head">💳 ③ カード登録で始める <span class="way-pill">最初の2週間無料</span></div>
-                <p>カードを登録すると、<strong>最初の2週間は無料</strong>。以降は月額980円（税込）で、いつでも解約できます。決済は<strong>Stripe</strong>が管理し、アプリはカード情報を保持しません。</p>
-              </div>
-            </div>
-            <details class="qbox" style="margin-top:12px">
-              <summary>端末をまたいで使える？</summary>
-              <div class="body">メールアドレスで<strong>ログイン</strong>すれば、<strong>プレミアムをスマホ・PCなど複数端末で引き継げます</strong>。ご利用にはログインが必要で、トップの閲覧と初回のセットアップだけ登録前から進められます。ログインはメールに届く<strong>6桁コード</strong>を入力するだけです（パスワードは使いたい方だけ、あとから設定できます）。</div>
-            </details>
-            <div class="note-callout" style="margin-top:10px"><span class="ic">ℹ️</span><div>お申し込み・コードの入力・お支払いは、すべて<strong>アプリ内</strong>で行います。このサイトでは手続きできません。無料コードは<a class="inline" href="https://note.com/gifted_arnica594" target="_blank" rel="noopener">Dr.ノードのnote</a>で配布しています。</div></div>
-          </div>
-        </div>
-        <div class="step reveal">
-          <div class="badge done">✓</div>
-          <div class="step-card">
-            <h3>完了！</h3>
-            <p>登録後すぐ、⭐プレミアムフィルタで作者がまとめた知識を検索できます。自分・部署の知識と並べて横断検索も可能です。</p>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div class="route-panel" id="route-premium"><div class="route-intro"><h3>プレミアムの新規受付は終了しました</h3><p>すでにご契約中の方は、契約期間の終了まではプレミアムをご利用いただけます。</p><p><a class="inline" href="premium.html#notice">お知らせを見る</a></p></div></div>
 
   </div>
 </section>
